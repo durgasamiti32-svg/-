@@ -1,2 +1,2 @@
 // Supabase Project Settings > API থেকে URL এবং Publishable/anon key বসান। service_role key দেবেন না।
-window.DURGA_CONFIG={SUPABASE_URL:"https://jdtjoyvnfidtgrfwsosx.supabase.co",SUPABASE_ANON_KEY:"sb_publishable_Z3kT6ko5zq4j2FdTyjZbkg_elXKv7QE"};
+window.DURGA_CONFIG={SUPABASE_URL:"https://gjxbepxsuutincktcqce.supabase.co",SUPABASE_ANON_KEY:"sb_publishable_HxqZLH6JEdPIus7t227E-g_sPTCO8dj"};
